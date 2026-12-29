@@ -1,0 +1,308 @@
+/* basic page */
+
+body {
+  margin: 0;
+  background: #e9e9e9;
+  color: #1c1c1c;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #fff;
+}
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  height: 80px;
+  background: #141418;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+}
+
+.logo {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  margin-left: 28px;
+}
+
+.links a:hover {
+  color: #9ec0ff;
+}
+
+.block {
+  padding: 56px 80px 64px;
+}
+
+.gray {
+  background: #f4f4f5;
+}
+
+h2 {
+  font-size: 28px;
+  margin-bottom: 22px;
+}
+
+h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+/* hero */
+
+.hero {
+  padding: 88px 80px 80px;
+  background: #111216;
+  color: #fff;
+}
+
+.kicker {
+  color: #8eb4ff;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 64px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.lead {
+  font-size: 18px;
+  line-height: 1.45;
+  max-width: 560px;
+  color: #d5d5d8;
+}
+
+/* jons row */
+
+.jon {
+  display: flex;
+  gap: 36px;
+}
+
+.jon img {
+  width: 320px;
+  height: 400px;
+  object-fit: cover;
+  object-position: 70% center;
+  display: block;
+  background: #222;
+}
+
+.credit {
+  font-size: 12px;
+  color: #777;
+  margin-top: 8px;
+}
+
+.jon-text {
+  padding-top: 8px;
+}
+
+.meta {
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.jon-text p {
+  font-size: 16px;
+  line-height: 1.5;
+  max-width: 640px;
+  margin-bottom: 12px;
+}
+
+/* project cards */
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  width: 33%;
+  background: #fff;
+  border: 1px solid #e2e2e4;
+  padding-bottom: 16px;
+}
+
+.card:hover {
+  background: #d5e4fb;
+}
+
+.pic {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.card h3,
+.card p {
+  padding: 0 14px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.4;
+  color: #333;
+}
+
+/* list rows */
+
+.line,
+.person,
+.cast {
+  background: #fff;
+  border: 1px solid #e4e4e6;
+  padding: 16px 18px;
+  margin-bottom: 10px;
+}
+
+.line:hover,
+.person:hover,
+.cast:hover {
+  background: #d5e4fb;
+}
+
+.line p,
+.person p,
+.cast p,
+.fact p {
+  font-size: 15px;
+  line-height: 1.4;
+  color: #333;
+}
+
+.person,
+.cast {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.sq {
+  width: 84px;
+  height: 84px;
+  background: #cfcfd4;
+  flex-shrink: 0;
+}
+
+/* fake play button */
+
+.play {
+  width: 36px;
+  height: 36px;
+  background: #2a5bd7;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cast:hover .play {
+  background: #16356e;
+}
+
+.note {
+  margin-top: -8px;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+/* bottom info */
+
+.facts {
+  display: flex;
+  gap: 16px;
+}
+
+.fact {
+  width: 33%;
+  background: #f4f4f5;
+  padding: 16px;
+}
+
+.footer {
+  background: #141418;
+  color: #fff;
+  padding: 20px 80px;
+}
+
+.footer p {
+  font-size: 14px;
+}
+
+
+@media (max-width: 800px) {
+  .nav,
+  .hero,
+  .block,
+  .footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .nav {
+    height: auto;
+    display: block;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+  .links a {
+    margin-left: 0;
+    margin-right: 16px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .jon,
+  .cards,
+  .facts {
+    display: block;
+  }
+
+  .jon img,
+  .card,
+  .fact {
+    width: 100%;
+    height: auto;
+  }
+
+  .jon img {
+    height: 280px;
+    margin-bottom: 8px;
+  }
+
+  .card {
+    margin-bottom: 16px;
+  }
+}
